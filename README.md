@@ -27,8 +27,8 @@ Sem interface gráfica — só logs no terminal (ou serviço Windows em segundo 
 ## Instalação rápida
 
 ```bat
-git clone https://github.com/lucaslima1dev/Miguel-Refrigeracao.git
-cd Miguel-Refrigeracao
+git clone https://github.com/lucaslima1dev/miguelrefrigeracao.git
+cd miguelrefrigeracao
 npm install
 copy .env.example .env
 ```
