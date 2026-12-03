@@ -1,0 +1,9 @@
+node_modules/
+auth_info/
+output/
+logs/
+.env
+*.log
+*.pdf
+.DS_Store
+Thumbs.db
